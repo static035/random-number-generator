@@ -2,6 +2,8 @@
 
 A clean, lightweight random number generator built with React and Tailwind CSS. Enter a custom maximum limit (or stick with the default of 10) and generate a random number in a single click.
 
+🔗 **[Live Demo](https://random-number-generator-phi-opal.vercel.app/)**
+
 ## Features
 
 - **Custom Range:** Set any positive upper limit, or leave it blank to default to `10`.
